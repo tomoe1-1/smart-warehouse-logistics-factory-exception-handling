@@ -106,7 +106,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "C:\\Users\\12296\\.gemini\\antigravity\\brain\\216e5ad0-c86e-40c1-8e01-c35947c837d3\\scratch\\build-env",
+    "outputFileTracingRoot": ".",
     "allowedDevOrigins": [
       "127.0.0.1"
     ],
@@ -353,12 +353,12 @@
           "as": "*.css"
         }
       },
-      "root": "C:\\Users\\12296\\.gemini\\antigravity\\brain\\216e5ad0-c86e-40c1-8e01-c35947c837d3\\scratch\\build-env"
+      "root": "."
     },
-    "repoRoot": "C:\\Users\\12296\\.gemini\\antigravity\\brain\\216e5ad0-c86e-40c1-8e01-c35947c837d3\\scratch\\build-env",
+    "repoRoot": ".",
     "distDirRoot": ".next"
   },
-  "appDir": "C:\\Users\\12296\\.gemini\\antigravity\\brain\\216e5ad0-c86e-40c1-8e01-c35947c837d3\\scratch\\build-env",
+  "appDir": ".",
   "relativeAppDir": "",
   "files": [
     ".next\\package.json",

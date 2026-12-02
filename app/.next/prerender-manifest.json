@@ -6,7 +6,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 12183,
+      "htmlSize": 25497,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -79,7 +79,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 14526,
+      "htmlSize": 27688,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -115,7 +115,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 12696,
+      "htmlSize": 26010,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -151,7 +151,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 19969,
+      "htmlSize": 42094,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -253,7 +253,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 12687,
+      "htmlSize": 26001,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -289,7 +289,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 12690,
+      "htmlSize": 26004,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -325,7 +325,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 12684,
+      "htmlSize": 25998,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -361,7 +361,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 12692,
+      "htmlSize": 26006,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -401,7 +401,7 @@
       "routeType": "shell",
       "response": "initial",
       "compute": "static",
-      "htmlSize": 2899,
+      "htmlSize": 3124,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -444,8 +444,8 @@
   },
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "3796ddeabc8edeedbcd96dc69e7058b6",
-    "previewModeSigningKey": "011ae7d760e8a4acffbd12e1981f0394b2c67c36f7518d7e09ecb8e35e8e1a6f",
-    "previewModeEncryptionKey": "de66b8336b9e846d198ca5ab6043d5f79f7bb96f7d2d7611e33d5f53357b3240"
+    "previewModeId": "103b521e93a95bb28428a749bf0e633a",
+    "previewModeSigningKey": "6e4818a91a79d4c524540585f759e92215954636b91206db622f7c8dda2c21a0",
+    "previewModeEncryptionKey": "06fa5e484462f0812ed3e96aad61eb142a9e63d22ce54334de04a60802c03d37"
   }
 }

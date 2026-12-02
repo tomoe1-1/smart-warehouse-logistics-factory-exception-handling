@@ -1,13 +1,13 @@
 1:"$Sreact.fragment"
 2:"$Sreact.suspense"
-3:"/_next/static/chunks/1_wlzxoiuciop.js"
-4:"/_next/static/chunks/06miwz847oe05.js"
-5:"/_next/static/chunks/2_cebv401orz6.js"
+3:"/_next/static/chunks/0w7hvm8cuaavt.js"
+4:"/_next/static/chunks/2r_9bkcl_j1eq.js"
+5:"/_next/static/chunks/0_-tt7k7aitmr.js"
 6:I[28739,["$3","$4","$5"],"Providers"]
 7:I[39756,["$3","$4","$5"],"default"]
 8:I[37457,["$3","$4","$5"],"default"]
 d:I[47257,["$3","$4","$5"],"ClientPageRoot"]
-e:"/_next/static/chunks/2poef8jt4ccmr.js"
+e:"/_next/static/chunks/1xitdsg47_cww.js"
 f:I[31713,["$3","$4","$5","$e"],"default"]
 10:I[97367,["$3","$4","$5"],"OutletBoundary"]
 14:"ViewportBoundary"
@@ -15,7 +15,7 @@ f:I[31713,["$3","$4","$5","$e"],"default"]
 16:"MetadataBoundary"
 17:I[97367,["$3","$4","$5"],"$16"]
 18:I[27201,["$3","$4","$5"],"IconMark"]
-:HL["/_next/static/chunks/37s9_csu0l6rb.css","style"]
+:HL["/_next/static/chunks/3334ws78eakz8.css","style"]
 a:X
 a:C
 b:X
@@ -23,12 +23,12 @@ b:300
 b:C
 13:X
 13:C
-c:[["children",{"s":"__PAGE__","h":49314,"d":{"r":["$","$1","c",{"children":[["$","$Ld",null,{"Component":"$f","serverProvidedParams":null}],[["$","script","script-0",{"src":"/_next/static/chunks/2poef8jt4ccmr.js","async":true}]],["$","$L10",null,{"children":["$","$2",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":"$13","s":"$b"}}]]
+c:[["children",{"s":"__PAGE__","h":49314,"d":{"r":["$","$1","c",{"children":[["$","$Ld",null,{"Component":"$f","serverProvidedParams":null}],[["$","script","script-0",{"src":"/_next/static/chunks/1xitdsg47_cww.js","async":true}]],["$","$L10",null,{"children":["$","$2",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":"$13","s":"$b"}}]]
 1a:X
 1a:C
 1d:X
 1d:C
-0:{"t":{"t":{"s":"","h":49234,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/37s9_csu0l6rb.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/1_wlzxoiuciop.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/06miwz847oe05.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2_cebv401orz6.js","async":true}]],["$","html",null,{"lang":"zh-CN","className":"dark h-full antialiased","children":["$","body",null,{"className":"min-h-full","children":["$","$2",null,{"fallback":["$","p",null,{"className":"px-6 py-6 text-sm text-muted-foreground","children":"正在读取本机演示数据…"}],"children":["$","$L6",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"异常调度软件层"}],["$","meta","1",{"name":"description","content":"挂接现有 WMS 与 MES 的仓储异常调度闭环。发现、初判、调度、追踪、关闭、沉淀。"}],["$","link","2",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","3",{"rel":"icon","href":"/icon.svg?icon.3ogqyke30i0ka.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":"$1a","s":"$b"}},"a":"$@1b","u":"$@1c","b":"_lnNZAZxEmdpxTsvIm2RA","r":"$1d"}
+0:{"t":{"t":{"s":"","h":49234,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3334ws78eakz8.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0w7hvm8cuaavt.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2r_9bkcl_j1eq.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/0_-tt7k7aitmr.js","async":true}]],["$","html",null,{"lang":"zh-CN","className":"dark h-full antialiased","children":["$","body",null,{"className":"min-h-full","children":["$","$2",null,{"fallback":["$","div",null,{"className":"flex min-h-screen items-center justify-center px-6","children":["$","div",null,{"className":"glass-panel flex items-center gap-3 px-6 py-4 text-sm text-muted-foreground","children":[["$","span",null,{"className":"h-2.5 w-2.5 animate-pulse rounded-full bg-teal-bright shadow-[0_0_12px_rgba(52,224,208,0.85)]"}],"正在读取本机演示数据…"]}]}],"children":["$","$L6",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"异常调度软件层"}],["$","meta","1",{"name":"description","content":"挂接现有 WMS 与 MES 的仓储异常调度闭环。发现、初判、调度、追踪、关闭、沉淀。"}],["$","link","2",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","3",{"rel":"icon","href":"/icon.svg?icon.2ogi8g000qefv.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":"$1a","s":"$b"}},"a":"$@1b","u":"$@1c","b":"VcOFzdlzsoEpuAt4CDmET","r":"$1d"}
 11:null
 1c:false
 1b:null
