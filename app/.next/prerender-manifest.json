@@ -6,7 +6,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 25497,
+      "htmlSize": 26358,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -79,7 +79,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27688,
+      "htmlSize": 28549,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -115,7 +115,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 26010,
+      "htmlSize": 26871,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -151,7 +151,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 42094,
+      "htmlSize": 43205,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -173,6 +173,42 @@
       "srcRoute": "/assistant",
       "dataRoute": "/assistant.rsc",
       "prefetchDataRoute": "/assistant.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/devices": {
+      "renderingMode": "PARTIALLY_STATIC",
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 26876,
+      "experimentalPPR": true,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(?:[\\w-]+-Google|Google-[\\w-]+|Chrome-Lighthouse|Slurp|DuckDuckBot|baiduspider|yandex|sogou|bitlybot|tumblr|vkShare|quora link preview|redditbot|ia_archiver|Bingbot|BingPreview|applebot|facebookexternalhit|facebookcatalog|Twitterbot|LinkedInBot|Slackbot|Discordbot|WhatsApp|SkypeUriPreview|Yeti|googleweblight).*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/devices",
+      "dataRoute": "/devices.rsc",
+      "prefetchDataRoute": "/devices.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -253,7 +289,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 26001,
+      "htmlSize": 26862,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -289,7 +325,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 26004,
+      "htmlSize": 26865,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -325,7 +361,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 25998,
+      "htmlSize": 27107,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -361,7 +397,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 26006,
+      "htmlSize": 26867,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -444,8 +480,8 @@
   },
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "103b521e93a95bb28428a749bf0e633a",
-    "previewModeSigningKey": "6e4818a91a79d4c524540585f759e92215954636b91206db622f7c8dda2c21a0",
-    "previewModeEncryptionKey": "06fa5e484462f0812ed3e96aad61eb142a9e63d22ce54334de04a60802c03d37"
+    "previewModeId": "bcc6cc67ce1fb66f86a01b3e3bde460c",
+    "previewModeSigningKey": "f6f855d87133fc067a57909584a9ba6ef9e618b5b1fa5d7005b7e9a5195aadb6",
+    "previewModeEncryptionKey": "ddb5afd9994981ecdd234b84254732798e8f0756ec9c61716e4e64aeabbf89a2"
   }
 }

@@ -106,7 +106,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": ".",
+    "outputFileTracingRoot": "F:\\仓储异常调度软件层-可运行版\\app",
     "allowedDevOrigins": [
       "127.0.0.1"
     ],
@@ -353,12 +353,12 @@
           "as": "*.css"
         }
       },
-      "root": "."
+      "root": "F:\\仓储异常调度软件层-可运行版\\app"
     },
-    "repoRoot": ".",
+    "repoRoot": "F:\\仓储异常调度软件层-可运行版\\app",
     "distDirRoot": ".next"
   },
-  "appDir": ".",
+  "appDir": "F:\\仓储异常调度软件层-可运行版\\app",
   "relativeAppDir": "",
   "files": [
     ".next\\package.json",

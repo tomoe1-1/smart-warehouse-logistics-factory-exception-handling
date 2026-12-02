@@ -50,6 +50,20 @@
       }
     }
   },
+  "/devices": {
+    "hints": 49216,
+    "slots": {
+      "children": {
+        "hints": 49248,
+        "slots": {
+          "children": {
+            "hints": 49312,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
   "/loop/[id]": {
     "hints": 49216,
     "slots": {

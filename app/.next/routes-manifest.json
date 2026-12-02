@@ -134,10 +134,28 @@
       "namedRegex": "^/api/state(?:/)?$"
     },
     {
+      "page": "/api/telemetry/equipment",
+      "regex": "^/api/telemetry/equipment(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/telemetry/equipment(?:/)?$"
+    },
+    {
+      "page": "/api/telemetry/warehouse",
+      "regex": "^/api/telemetry/warehouse(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/telemetry/warehouse(?:/)?$"
+    },
+    {
       "page": "/assistant",
       "regex": "^/assistant(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/assistant(?:/)?$"
+    },
+    {
+      "page": "/devices",
+      "regex": "^/devices(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/devices(?:/)?$"
     },
     {
       "page": "/favicon.ico",

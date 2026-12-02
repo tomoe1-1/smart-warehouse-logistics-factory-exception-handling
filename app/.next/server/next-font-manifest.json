@@ -3,6 +3,7 @@
     "[project]/app/_not-found/page": [],
     "[project]/app/adapters/page": [],
     "[project]/app/assistant/page": [],
+    "[project]/app/devices/page": [],
     "[project]/app/loop/[id]/page": [],
     "[project]/app/loop/page": [],
     "[project]/app/page": [],
